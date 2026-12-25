@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kit de Crise Jarvis</title>
+<style>
+body{font-family:system-ui,Arial;margin:0;padding:16px;background:#111;color:#eee}
+h1{font-size:20px} h2{font-size:16px;margin-top:22px;color:#d6ee91}
+.card{background:#1e1e1e;padding:14px;border-radius:10px;margin:10px 0}
+button{padding:10px 14px;border-radius:8px;border:0;background:#d6ee91;font-weight:bold}
+input,textarea{width:100%;box-sizing:border-box;padding:10px;margin:6px 0;border-radius:6px;border:1px solid #444;background:#222;color:#fff}
+</style></head><body>
+<h1>Kit de Crise Jarvis - hors ligne</h1>
+<div class="card">
+<b>Numeros d'urgence :</b><br>
+112 (Europe) - 15 (SAMU) - 17 (Police) - 18 (Pompiers) - 114 (SMS malentendants)
+</div>
+<div class="card">
+<b>Lieu de rassemblement :</b> <br>
+<b>Contacts :</b><br>
+Aucun contact enregistre dans urgence.json
+</div>
+<h2>Checklist</h2>
+<div class="card">
+<label><input type="checkbox"> Eau / nourriture 72h</label><br>
+<label><input type="checkbox"> Papiers / ordonnances / copies</label><br>
+<label><input type="checkbox"> Batterie / lampe / radio</label><br>
+<label><input type="checkbox"> Cle USB Jarvis + chargeur</label><br>
+<label><input type="checkbox"> Point de rassemblement connu</label>
+</div>
+<h2>Calculatrice hors ligne</h2>
+<div class="card">
+<input id="expr" placeholder="ex: (250+40)*3">
+<button onclick="calc()">Calculer</button>
+<div id="res" style="margin-top:8px;font-size:20px"></div>
+</div>
+<h2>Notes locales</h2>
+<div class="card">
+<textarea id="notes" rows="5" placeholder="Notes de crise..."></textarea>
+<button onclick="saveNotes()">Sauver</button> <span id="ns"></span>
+</div>
+<script>
+function calc(){
+ try {
+  const e=document.getElementById('expr').value.replace(/[^0-9+\-*/(). ]/g,'');
+  document.getElementById('res').textContent = Function('return '+e)();
+ } catch(e) { document.getElementById('res').textContent='Erreur'; }
+}
+function saveNotes(){
+ localStorage.setItem('jarvis_notes', document.getElementById('notes').value);
+ document.getElementById('ns').textContent='Sauvegarde';
+}
+document.getElementById('notes').value = localStorage.getItem('jarvis_notes') || '';
+</script>
+</body></html>

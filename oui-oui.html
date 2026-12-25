@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oui-Oui Jarvis</title>
+<style>
+:root{--f:#eef3f6;--c:#fff;--t:#122c3f;--a:#0b6e75;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--f:#0e1c27;--c:#172b39;--t:#e5f0f5;--a:#4cc3c9;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:auto;max-width:820px;padding:16px;background:var(--f);color:var(--t);font:16px/1.5 system-ui,sans-serif}
+section{background:var(--c);padding:14px;margin:12px 0;border-radius:8px}
+h1,h2{margin:.2em 0;color:var(--a)}h2{font-size:1.1rem}
+button,select,input{font:inherit;margin:4px 4px 4px 0;padding:8px 12px}
+pre,textarea{width:100%;box-sizing:border-box;white-space:pre-wrap;padding:8px;font:inherit}
+.badge{display:inline-block;padding:2px 8px;border-radius:99px;background:#ddd;font-size:12px}
+.ok{background:#c8f7c5}.ko{background:#f7c5c5}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<h1>Oui-Oui <span id="badge" class="badge">…</span></h1>
+<p id="etat">Connexion à Jarvis…</p>
+
+<section>
+  <h2>Commande Jarvis</h2>
+  <div class="row">
+    <input id="commande" placeholder="Ex: mode crise, nettoie le pc, ecris un script qui..." style="flex:1">
+    <button id="btnEnvoyer">Envoyer</button>
+  </div>
+  <div class="row">
+    <button data-cmd="etat systeme">État</button>
+    <button data-cmd="sauvegarde">Sauvegarde</button>
+    <button data-cmd="mode crise">Mode crise</button>
+    <button data-cmd="nettoie le pc">Temp</button>
+    <button data-cmd="cherche doublons">Doublons</button>
+    <button data-cmd="etat reseaux">Réseaux</button>
+    <button data-cmd="morse sos jarvis">Morse</button>
+  </div>
+  <pre id="reponse">Réponse ici…</pre>
+</section>
+
+<section>
+  <h2>Code & Patch</h2>
+  <textarea id="demande" rows="2" placeholder="Ex: un script qui trie les fichiers par extension"></textarea>
+  <div class="row">
+    <select id="cible">
+      <option value="">Nouveau script</option>
+      <option value="assistant.py">assistant.py</option>
+      <option value="pc_cleaner.py">pc_cleaner.py</option>
+      <option value="radio_core.py">radio_core.py</option>
+    </select>
+    <button id="btnCode">Générer + Tester</button>
+    <button id="btnPatch">Proposer patch</button>
+    <button id="btnConfirm">Confirmer patch</button>
+  </div>
+  <pre id="codeRes">Résultat…</pre>
+</section>
+
+<section>
+  <h2>Voix</h2>
+  <button id="btnEcouter">🎤 Écouter</button>
+  <button id="btnLire">🔊 Lire</button>
+  <textarea id="texte" rows="2" placeholder="Texte"></textarea>
+</section>
+<section>
+  <h2>Bibliothèque (PC + Drive + Web)</h2>
+  <input id="biblioQuestion" type="text" placeholder="Pose ta question ou utilise le micro..." style="width:70%;padding:6px;">
+  <button id="biblioMicro" type="button">🎤 Parler</button>
+  <button id="biblioEnvoyer" type="button">Envoyer</button>
+  <p id="biblioStatut"></p>
+  <pre id="biblioReponse" style="white-space:pre-wrap;background:#111;color:#eee;padding:10px;border-radius:6px;"></pre>
+</section>
+
+<script>
+const $ = id => document.getElementById(id);
+const api = (p, b, m='POST') => fetch(p, {
+  method: m,
+  headers: {'Content-Type':'application/json'},
+  body: b ? JSON.stringify(b) : undefined
+}).then(r => r.json());
+
+async function ping() {
+  try {
+    const d = await api('/api/status', null, 'GET');
+    $('badge').textContent = 'connecté';
+    $('badge').className = 'badge ok';
+    $('etat').textContent = 'PC joignable · IP ' + (d.ip || '?') + ' · crise : ' + (d.crise ? 'active' : 'inactive');
+  } catch(e) {
+    $('badge').textContent = 'hors ligne';
+    $('badge').className = 'badge ko';
+    $('etat').textContent = 'Erreur : ' + e.message;
+  }
+}
+
+async function envoyer(txt) {
+  txt = (txt || '').trim();
+  if (!txt) return;
+  $('reponse').textContent = '⏳ Traitement...';
+  try {
+    const d = await api('/api/command', {phrase: txt});
+    $('reponse').textContent = d.reponse || JSON.stringify(d);
+  } catch(e) {
+    $('reponse').textContent = 'Erreur : ' + e.message;
+  }
+}
+
+$('btnEnvoyer').onclick = () => envoyer($('commande').value);
+$('commande').addEventListener('keydown', e => { if(e.key === 'Enter') envoyer($('commande').value); });
+document.querySelectorAll('[data-cmd]').forEach(b => b.onclick = () => envoyer(b.dataset.cmd));
+
+$('btnCode').onclick = async () => {
+  const d = $('demande').value.trim();
+  if (!d) return;
+  $('codeRes').textContent = '⏳ Génération + test...';
+  try {
+    const r = await api('/api/code', {demande: d});
+    $('codeRes').textContent = r.reponse || JSON.stringify(r);
+  } catch(e) { $('codeRes').textContent = 'Erreur : ' + e.message; }
+};
+
+$('btnPatch').onclick = async () => {
+  const cible = $('cible').value;
+  const demande = $('demande').value.trim();
+  if (!cible || !demande) { $('codeRes').textContent = 'Choisis un fichier + demande'; return; }
+  $('codeRes').textContent = '⏳ Proposition patch...';
+  try {
+    const r = await api('/api/patch', {cible, demande});
+    $('codeRes').textContent = r.reponse || JSON.stringify(r);
+  } catch(e) { $('codeRes').textContent = 'Erreur : ' + e.message; }
+};
+
+$('btnConfirm').onclick = async () => {
+  $('codeRes').textContent = '⏳ Application...';
+  try {
+    const r = await api('/api/confirm_patch', {});
+    $('codeRes').textContent = r.reponse || JSON.stringify(r);
+  } catch(e) { $('codeRes').textContent = 'Erreur : ' + e.message; }
+};
+
+let rec = null;
+$('btnEcouter').onclick = () => {
+  const R = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!R) return alert('Reconnaissance vocale : utilise Chrome.');
+  rec = new R();
+  rec.lang = 'fr-FR';
+  rec.onresult = e => {
+    const t = e.results[e.results.length-1][0].transcript.trim();
+    $('texte').value = t;
+    $('commande').value = t;
+    envoyer(t);
+  };
+  rec.start();
+};
+
+$('btnLire').onclick = () => {
+  const u = new SpeechSynthesisUtterance($('texte').value || $('reponse').textContent);
+  u.lang = 'fr-FR';
+  speechSynthesis.speak(u);
+};
+
+ping();
+</script>
+</body>
+</html>

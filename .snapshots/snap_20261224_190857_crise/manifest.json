@@ -1,0 +1,13 @@
+{
+  "date": "20261224_190857",
+  "reason": "crise",
+  "files": {
+    "assistant.py": "72a1eb103ca82cc97ce0bdf1eec55c3e0f028be4f53c92e02551712b2bf8a23a",
+    "os_adapter.py": "6b559ccadd48cff909d56b682ea3d29c6448a06fc1966d56de0d38f90d4a4f31",
+    "crisis_manager.py": "aa055f1bf85146304e7259e0ad6f65b3734ec17e121f5c0c2b9db17f16c08962",
+    "radio_core.py": "e14ca463cd9dd9b91a9fce74fc5a6db71339825c1b74321ec304e15e6aa5d6b8"
+  },
+  "data": [
+    "data.db"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "date": "20261224_191050",
+  "reason": "commande",
+  "files": {
+    "assistant.py": "72a1eb103ca82cc97ce0bdf1eec55c3e0f028be4f53c92e02551712b2bf8a23a",
+    "os_adapter.py": "6b559ccadd48cff909d56b682ea3d29c6448a06fc1966d56de0d38f90d4a4f31",
+    "crisis_manager.py": "aa055f1bf85146304e7259e0ad6f65b3734ec17e121f5c0c2b9db17f16c08962",
+    "radio_core.py": "e14ca463cd9dd9b91a9fce74fc5a6db71339825c1b74321ec304e15e6aa5d6b8",
+    "urgence.json": "a1633a5c21f8504392ee18c8f9147cc7b5f7e62871e775b2463bc920a6b3fb20",
+    "jarvis_crise.html": "0ba3c1282db01fe054ffb1ffd2b7fcd0a9691d2af8b499e401b64b71d5628ae5"
+  },
+  "data": [
+    "data.db"
+  ]
+}

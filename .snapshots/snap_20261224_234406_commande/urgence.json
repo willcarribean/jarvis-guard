@@ -1,0 +1,12 @@
+{
+  "numeros": {
+    "urgence_eu": "112",
+    "samu": "15",
+    "police": "17",
+    "pompiers": "18",
+    "sourds_malentendants": "114"
+  },
+  "contacts": [],
+  "lieu_rassemblement": "",
+  "notes": "Remplis urgence.json avec tes contacts et consignes."
+}

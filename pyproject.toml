@@ -1,0 +1,9 @@
+[project]
+name = "jarvis-guard"
+version = "0.1.0"
+description = "Architecture modulaire sécurisée pour Jarvis Guard (socle N1/N2/N3, outils métier et suivi Sanctuary)."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

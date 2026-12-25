@@ -1,0 +1,3300 @@
+{
+  "kind": "temp",
+  "count": 823,
+  "total_bytes": 2118651645,
+  "total_human": "2020.5 Mo",
+  "files": [
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\.ses",
+      "size": 53
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\019c3e3f-a023-4601-b490-33628cb2c0ee.tmp",
+      "size": 18330376
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\0243174b-034e-4bc5-82e0-cdc29a967850.tmp",
+      "size": 3104315
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\05156b9a-866e-44f2-8b83-8993e7783382.tmp",
+      "size": 18330376
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\055c326b-5f2e-4d84-84fc-5a4ad94249ae.tmp",
+      "size": 701773
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\056b7325-bce0-490b-8ca7-ffe6b2cabff1.tmp",
+      "size": 312355
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\0678a2fc-a23f-4291-bacc-d723a220da75.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\08d59f96-18d5-4c1b-b688-aa3892e97223.tmp",
+      "size": 323210
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\0911d0d3-343a-45ec-a059-4d341154e02d.tmp",
+      "size": 18330376
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\09819894-485c-4e94-b62f-5fae850c3cdf.tmp",
+      "size": 701389
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\0a126e32-da76-4ac5-b9dc-1ed12a546f21.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\0ae8d6d6-73ac-45fc-8b01-b6be71cc2b4c.tmp",
+      "size": 701335
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\0eeff447-7621-4549-970c-be5c331aeab5.tmp",
+      "size": 701427
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\0f6d4c92-db4a-4e3a-adcc-a78201b422e0.tmp",
+      "size": 16916
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\0fdd8c4e-cc81-402c-8e4b-c71b40539fcf.tmp",
+      "size": 701675
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\100d9a70-0e5e-4690-8d51-5d2f5b407c9d.tmp",
+      "size": 88454
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\103ca3c8-1b29-4918-ad73-1bc3ae031732.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\1168498519.bin",
+      "size": 113
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\140687c3-0e90-4cc1-a6cf-4254814e01cb.tmp",
+      "size": 18330062
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\1561d5e1-530a-4486-81ec-a09b7981c140.tmp",
+      "size": 18330376
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\156a96b5-a04b-4b76-8ac9-13802268c5e1.tmp",
+      "size": 162060
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\157769c3-6338-4ac5-950a-4814664eec97.tmp",
+      "size": 5681371
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\16bbf584-a7d9-4363-b285-630c2591bbe5.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\178032f6-e84c-49a2-becf-7f97e6c47e5f.tmp",
+      "size": 701675
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\17f30e78-4a46-42a6-81de-8d1e6f879a40.tmp",
+      "size": 1402395
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\184336dd-3b86-4742-a7e7-7f0622fad9b8.tmp",
+      "size": 13002
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\1944929944.bin",
+      "size": 113
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\1acf0921-fcbe-4712-8ba6-3bcc87fd2ff9.tmp",
+      "size": 12753936
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\1d26fef7-c1be-455e-8116-ff3fd0812f12.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\2052114892.bin",
+      "size": 113
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\2109983525.bin",
+      "size": 113
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\222b18e7-901b-46d9-9d9a-278ba2f796bf.tmp",
+      "size": 701389
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\270db318-30c9-4282-9565-78256901bd0d.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\27f11bbf-ecbc-463b-a0db-760c2422fe5b.tmp",
+      "size": 18330376
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\28d434cc-8c6e-4d14-a6fa-294981064bb0.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\2ab6502d-eebe-4b14-8503-816b163e2be4.tmp",
+      "size": 18330376
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\2b9672c6-db27-40b3-b6b5-95efba93b751.tmp",
+      "size": 16916
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\2bbf8300-f70a-4c7d-ad3a-a841c71b48e8.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\2dc7a8b9-b6b3-4d8e-b7db-8c2096a86bc9.tmp",
+      "size": 13002
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\2f35e075-c1b7-4586-8b76-54a76ecd3799.tmp",
+      "size": 14850
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\2f7b4fe8-6710-417a-ad7d-bd59a769931e.tmp",
+      "size": 316757
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\31a753c1-2bc5-4263-bcc0-fdc4a2004e85.tmp",
+      "size": 6587043
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\33baa25e-4800-4e1b-88c3-ee658a813f09.tmp",
+      "size": 701675
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\344d44ef-f100-43df-ab33-829a022dc844.tmp",
+      "size": 3153249
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\35c7a073-d65b-489e-8523-d60dd29f105a.tmp",
+      "size": 3468432
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\3694174318.bin",
+      "size": 113
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\3715018013.bin",
+      "size": 113
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\3954273535.bin",
+      "size": 113
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\3955830881.bin",
+      "size": 113
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\3b540c57-4376-4fe2-aafa-75a4d49d2d37.tmp",
+      "size": 18330376
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\3c359751-e070-4c24-a371-7330270be53a.tmp",
+      "size": 18330376
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\3ee06ea4-dfa5-4299-add6-af9dc2ee3843.tmp",
+      "size": 2718589
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\3fb1a56a-f165-41aa-87bc-77917ef281a8.tmp",
+      "size": 9076955
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\4245b723-bda9-4bd6-98ed-b894b2123be5.tmp",
+      "size": 130183
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\43297f7c-55c6-48d4-bdde-61d0d48bec49.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\43b3cd8d-8900-4e91-a8e0-b2fbad6df742.tmp",
+      "size": 701580
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\43cce596-e712-4b47-a82c-99d7c68bf84b.tmp",
+      "size": 3142703
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\466e68ba-b5d9-4702-b6a1-98034ded746a.tmp",
+      "size": 977615
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\4b0b280d-0835-4a5c-99a5-d9f1ac8d243a.tmp",
+      "size": 701207
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\4c2a8bec-510b-4dec-a6d7-701a7ba64003.tmp",
+      "size": 18330315
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\4c745fb4-59c2-452a-9b9e-d01e79bd3536.tmp",
+      "size": 701427
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\4cac3cfe-156c-4f38-bf80-ef0f20a554ae.tmp",
+      "size": 2555993
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\4cad8477-716d-4852-abf7-399ed2142d68.tmp",
+      "size": 18330376
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\4d8b3c2e-61b6-4fc6-b541-3cf19c8c0913.tmp",
+      "size": 18330376
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\4ebc5cc6-580b-4ddd-b8da-3b006e385c55.tmp",
+      "size": 701091
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\505e5a88-3bc1-444c-81a3-2d0c9d86cced.tmp",
+      "size": 312355
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\51d02af2-f26e-4f29-9def-22f2378d9c7c.tmp",
+      "size": 7678245
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\51df976c-ebcf-493a-8e4f-716af2d9b87a.tmp",
+      "size": 117333
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\53f05ec5-fe1a-4fb9-91d4-df6d401de6ed.tmp",
+      "size": 312367
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\56d0a073-5d3d-4faf-9936-2342c8d6af06.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\599db8a1-1a00-4bb8-9abe-af5d9ad4e81a.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\5a1ae825-e379-4e8e-9b9e-e38b7785e027.tmp",
+      "size": 18330376
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\5aafda22-4a73-47a6-a3c8-0a351757b67f.tmp",
+      "size": 9381239
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\5bd49423-29a5-4325-8196-53686676a42f.tmp",
+      "size": 701108
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\5c9bc5ea-7897-44b3-8c86-6dbc5941a4e5.tmp",
+      "size": 323145
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\604a9542-0192-443e-b1d0-e3f2c87fd1a8.tmp",
+      "size": 18330376
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\62ff3397-be82-40ba-b426-abe973cb0307.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\63c3c1a2-74d0-45fb-afd1-106ff19c107b.tmp",
+      "size": 16060133
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\63c6937f-12d2-4810-9171-be5a27f3ca3d.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\64f0500f-914f-4c23-95f7-6452cec17be3.tmp",
+      "size": 19151807
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\669f30c3-9c1a-48a6-8e4c-67db175d17c7.tmp",
+      "size": 312761
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\68df9a99-33d2-412b-8af1-c6e03736be68.tmp",
+      "size": 344445
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\698604e6-143e-4636-96dd-71d0c91511b4.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\6ae3aacb-e4c2-4d4c-b5a2-777fed354d66.tmp",
+      "size": 701072
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\6b7196be-1155-4660-90ea-f1656edd26f1.tmp",
+      "size": 13002
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\6ca6608b-7234-4229-92ec-e892b1da4e46.tmp",
+      "size": 6322635
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\70250b40-8bf1-4a24-8325-0957d64f81db.tmp",
+      "size": 18330376
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\71b81768-6017-41d2-a874-e8fbd8e7c758.tmp",
+      "size": 312568
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\71d382fe-8eb6-4e02-afb6-38033987c1d3.tmp",
+      "size": 4783427
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\723f6755-c324-4481-8962-562cb8e3dba2.tmp",
+      "size": 18330376
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\72dd199e-4e55-418b-9500-f9bd0082cef7.tmp",
+      "size": 701773
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\74331715-9d9c-444f-950b-737f19e50202.tmp",
+      "size": 701580
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\74826449-aabd-4e3e-a825-c2737e118e97.tmp",
+      "size": 116874
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\75bbc44f-6f4d-4c94-9c8d-e7c9612ca47c.tmp",
+      "size": 701300
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\769d9a8d-cf3f-4e93-abc5-c7adc1d45877.tmp",
+      "size": 312761
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\7786281d-4366-4175-8083-701d490851cd.tmp",
+      "size": 22444731
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\779db738-5dca-4e12-bcda-ab47761eab6e.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\78d12cf8-8abe-4c16-a485-7da1c46affa0.tmp",
+      "size": 312305
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\7addb2e3-ff5b-488c-adac-d32f754cbb60.tmp",
+      "size": 312761
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\7c29dc7f-ffe9-41bb-be68-b1103cf1f03c.tmp",
+      "size": 6438103
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\7c93f876-81b4-41c9-a8c4-307eea157033.tmp",
+      "size": 13002
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\7d831a3b-29c1-476c-bd01-f11d93188f7c.tmp",
+      "size": 701773
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\7f4400bc-0745-4ca6-832c-d699ee80159d.tmp",
+      "size": 13002
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\7fe3dd9a-e48a-4e4a-bd07-1d81157d254a.tmp",
+      "size": 12759976
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\7fe7f2b4-bf7b-44f4-a042-a457b680e01c.tmp",
+      "size": 14850
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\8259b7b8-e353-465c-a8f5-10709520a62d.tmp",
+      "size": 9142017
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\8270bfa0-d6aa-42af-9e11-c7a7e2938b97.tmp",
+      "size": 13002
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\84574a09-8f4d-4e61-83b0-8038f1f69db9.tmp",
+      "size": 115679
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\847510675.bin",
+      "size": 113
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\84948e4c-2a24-47f7-96b7-03d9e2dcfcd5.tmp",
+      "size": 7683494
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\85540479-23ca-4d83-b0df-81a360d36176.tmp",
+      "size": 7357789
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\8757d3a1-0c3f-4468-bf16-ea0de7abcf23.tmp",
+      "size": 312305
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\8770a6b6-4e9e-4fdc-9025-8f420a0efc8b.tmp",
+      "size": 18330376
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\8c27b81d-7b41-4808-a973-647a890041ec.tmp",
+      "size": 6959113
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\8d477128-894d-49bc-9cac-4df023bd57ae.tmp",
+      "size": 701773
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\8f4c6745-9f67-42b6-820a-7ea021e0462f.tmp",
+      "size": 312916
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\93f5fbba-1e95-40bc-af68-544797088259.tmp",
+      "size": 9307234
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\94b510fe-de25-439b-93cc-e21ee6f0d2e1.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\999446a5-cc57-4265-8a3b-8ac0d4e9c9ee.tmp",
+      "size": 323145
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\9b7b4f09-48a5-47d9-b84c-c66a77eeec9f.tmp",
+      "size": 312761
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\a0d15320-5cdd-4c96-b906-87bbce0eb7a0.tmp",
+      "size": 313176
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\a0ee887c-47d3-426b-ae2d-8d69c404e799.tmp",
+      "size": 18330376
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\a253136b-e024-4267-8b4d-417780c5ef4f.tmp",
+      "size": 13002
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\a4401ac2-c35e-428b-a368-33450a14f964.tmp",
+      "size": 701072
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\a56e0687-dc6c-43b4-900a-8eaddd02745b.tmp",
+      "size": 260170
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\a5bf9b94-3cd7-46e8-8dc7-578bc3012afc.tmp",
+      "size": 18330376
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\a5eae8c3-d13c-41e9-9eca-5eafeb5180a0.tmp",
+      "size": 313176
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\a7f78a6c-0cf5-4ae2-8756-64babb950841.tmp",
+      "size": 8787977
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\a893167b-caf9-494d-81da-f69c04e9e337.tmp",
+      "size": 7345535
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\aa6fb487-f399-4780-a2e7-c2d16b807e2f.tmp",
+      "size": 312568
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\aaf6ed4d-4599-49c4-b5ae-d4b64fef431d.tmp",
+      "size": 701427
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\abcb3a6a-9533-4fa9-ba18-bfb7e712c947.tmp",
+      "size": 313141
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\AdobeARM.log",
+      "size": 69695
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\AdobeARM_NotLocked.log",
+      "size": 1014
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\AdobeARM_UCB.log",
+      "size": 1831
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\af6c9c52-df51-4b71-af07-7df0524663a2.tmp",
+      "size": 162060
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\ArmUI.ini",
+      "size": 248350
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\assistant_installer_20261223180340.log",
+      "size": 1139
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\assistant_installer_20261223180342.log",
+      "size": 533
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\assistant_installer_20261224180344.log",
+      "size": 233
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\assistant_installer_20261224180345.log",
+      "size": 233
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\assistant_installer_20261225180346.log",
+      "size": 233
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\assistant_installer_20261225180348.log",
+      "size": 233
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\b0646491-f67d-4ad9-b542-9d0b64a65dbf.tmp",
+      "size": 6013082
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\b25df97e-6dc4-4485-b102-fb581fea6761.tmp",
+      "size": 70501
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\b26307f0-defe-456a-bd75-bc62e35c27cf.tmp",
+      "size": 323145
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\b29588a0-d544-4668-85e6-eb9afd2dfcbe.tmp",
+      "size": 701427
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\b361cdfa-ed14-4d2e-83ed-86cb701c5564.tmp",
+      "size": 6546482
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\b3a43bc8-65b9-4d62-ae3c-f712ccf5b4af.tmp",
+      "size": 18330376
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\b5b229ad-2281-4149-8406-c8e1ea895a67.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\b63a6b24-952f-4c94-935e-377d0c91fede.tmp",
+      "size": 19152325
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\b6e6e83a-431c-4a4d-83a3-2fb7b1d258c7.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\b6f62664-96d9-4b7f-ab00-850fda525417.tmp",
+      "size": 117389
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\bad52c21-2119-4a83-97f3-988947b73c91.tmp",
+      "size": 19150605
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\bc3902d8132f43e3ae086a009979fa88.db",
+      "size": 24576
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\bc3902d8132f43e3ae086a009979fa88.db-shm",
+      "size": 32768
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\bc3902d8132f43e3ae086a009979fa88.db-wal",
+      "size": 28872
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\bc3902d8132f43e3ae086a009979fa88.db.ses",
+      "size": 53
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\bca1fdb3-d7f8-4e32-9ed2-99540a7e7948.tmp",
+      "size": 701389
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\bca91f81-0c45-4288-9440-426435ad24f8.tmp",
+      "size": 489955
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\bddfb9e1-1163-4ab7-9e84-3f258a5c64ff.tmp",
+      "size": 13002
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\be55c59f-5987-4257-a405-64a291e83dfd.tmp",
+      "size": 12357800
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\be7f03b0-48a7-4e7a-92f4-f8334cb7b057.tmp",
+      "size": 323210
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\bfdaf06f-4c91-46ce-a982-65b66c15b831.tmp",
+      "size": 5388
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\c09dae31-fe41-42db-b603-33ef73fec5e3.tmp",
+      "size": 18330376
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\c14adaf2-cdc4-4d52-b676-c02c1d498580.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\c376c3b4-99ba-4863-abc3-28a568ed5f86.tmp",
+      "size": 335033
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\c5001370-2038-4cad-9fec-e8ba1d802558.tmp",
+      "size": 5147624
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\c5a092b7-bced-4d51-ba09-64ccfe3c82a9.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\c61791bf-b5eb-4fad-8a51-ea3d83e762be.tmp",
+      "size": 18330376
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\c6fbe4ea-03ad-40f6-bb95-d3f75349ade9.tmp",
+      "size": 7324149
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\c7e5e6da-87ec-4cdc-b2df-13620377826e.tmp",
+      "size": 48597
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\cd498f7b-12b8-46c7-af6f-1724c2ca7203.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\cf75f780-b9d4-4d60-8640-9f2315e7d7e2.tmp",
+      "size": 116070
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\CFG2FE5.tmp",
+      "size": 150
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\chrome_installer.log",
+      "size": 5720
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\ClaudeSetup.log",
+      "size": 8786
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\CUserswilstAppDataLocalProgramsOperaautoupdateopera_autoupdate.download.lock",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\cv_debug.log",
+      "size": 7829
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\d02a2821-ddc0-4a3e-80d1-15bc4402d298.tmp",
+      "size": 14850
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\d02cf712-9f4d-4f77-a4ce-ddef526ebefd.tmp",
+      "size": 3956646
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\d0926691-9cac-41df-9d5c-0ac83356bfa7.tmp",
+      "size": 6959383
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\d0d1bc34-efc7-43c9-aec6-07488080b402.tmp",
+      "size": 19098466
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\d0d9ae93-5eaf-4f10-b17b-c4440adb6376.tmp",
+      "size": 789910
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\d103ae17-f8d5-4137-bee9-2ebd94d67ce7.tmp",
+      "size": 1865280
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\d2967c9e-5a5d-4ed0-a0ea-b82b82a518a8.tmp",
+      "size": 18690249
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\d2ae27cd-ba10-4726-adb4-9eb76c35bab7.tmp",
+      "size": 18330376
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\d3716b99-989a-4259-b4ed-a6adf6367cb1.tmp",
+      "size": 701427
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\d42d5da5-816d-46d1-8987-c42f7c447a18.tmp",
+      "size": 6359953
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\d4e0ca9a-7c32-4399-9b91-e009536ef5f6.tmp",
+      "size": 18330376
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\d4e44815-065d-48f4-b77f-abd00296234b.tmp",
+      "size": 13002
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\d6b58b93-9f6f-485f-9eff-a17209c6fa4b.tmp",
+      "size": 11384676
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\da63bf05-8680-491e-995c-b45d3cbb458c.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\dab45aa3-6e4b-4e0d-98a6-4e19a4765e9a.tmp",
+      "size": 12155872
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\DELB270.tmp",
+      "size": 874912
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\e1517c85-9bc1-4726-ba26-343f17842b36.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\e22d5534-2344-429f-965f-d7168084fefd.tmp",
+      "size": 316757
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\e322985e-577a-4d72-ae63-b1f3678f12a9.tmp",
+      "size": 18330376
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\e4aed7ce-1883-4cc2-a175-2bf517fd3494.tmp",
+      "size": 312916
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\e6b93024-4ed1-4958-bc91-f092a87c2658.tmp",
+      "size": 19089167
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\e7c905c2-1fe5-4946-845d-dfb59507ed6d.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\eeb4486a-5d0c-4951-941d-42272febcd48.tmp",
+      "size": 4365366
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\eedea506-4c3d-4e18-b356-9411a3abf929.tmp",
+      "size": 312568
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\f392f2d1-11ac-42ca-ab28-87117e90ce4f.tmp",
+      "size": 19150598
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\f63f0429-f443-4fa8-8717-56031cdea922.tmp",
+      "size": 198707
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\f766459f-69ed-41c3-b711-78f010ac2690.tmp",
+      "size": 7083903
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\faba8d74-4f2d-4ff8-971e-87dbd5ea2a10.tmp",
+      "size": 313141
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\fe7bf05b-0f75-483e-b550-0b6caaf2a752.tmp",
+      "size": 316757
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\ff9c2ced-6b78-4524-b195-c69e1a83a19f.tmp",
+      "size": 701335
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\ffab97a0-32d3-4594-b5d3-48d90ac50655.tmp",
+      "size": 312761
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\gfw-httpget-auPdHgT3.txt",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\gfw-httpget-HBbi2oiZ.txt",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\gfw-httpget-ILV9w9T9.txt",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\gfw-install-9IiRdyMt.exe",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\gfw-install-C0bencUS.exe",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\gfw-install-hPKSoUYJ.exe",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\gfw-install-RM22R0VE.exe",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\GoogleDFSSetup_261223170357_16580.log",
+      "size": 178158
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_133346354.png",
+      "size": 143211
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_135856307.png",
+      "size": 339129
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_140641926.png",
+      "size": 301452
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_140819505.png",
+      "size": 337143
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_141456529.png",
+      "size": 314901
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_142331496.png",
+      "size": 355994
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_143904393.png",
+      "size": 351429
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_151221003.png",
+      "size": 362732
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_151337404.png",
+      "size": 355266
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_151724987.png",
+      "size": 334333
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_152800147.png",
+      "size": 356795
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_153647134.png",
+      "size": 347862
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_160159125.png",
+      "size": 233178
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_160403884.png",
+      "size": 288351
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_161451939.png",
+      "size": 334368
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_162642078.png",
+      "size": 343595
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_162847378.png",
+      "size": 379973
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_163156298.png",
+      "size": 370426
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_163751529.png",
+      "size": 336288
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_164327934.png",
+      "size": 356370
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_164436207.png",
+      "size": 371930
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_170616682.png",
+      "size": 317783
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_170858189.png",
+      "size": 342414
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_174505256.png",
+      "size": 376746
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_180445755.png",
+      "size": 216427
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_192617557.png",
+      "size": 332081
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\image_2026-12-25_200440411.png",
+      "size": 213435
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\jarvis_say.txt",
+      "size": 57
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\LAPTOP-2VN3CTJM-20260113-0021.log",
+      "size": 166064
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\LAPTOP-2VN3CTJM-20260116-1758.log",
+      "size": 166936
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\LAPTOP-2VN3CTJM-20260117-1841.log",
+      "size": 165010
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\LAPTOP-2VN3CTJM-20260201-0616.log",
+      "size": 263950
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\LAPTOP-2VN3CTJM-20260202-1322.log",
+      "size": 267332
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\LAPTOP-2VN3CTJM-20260210-2328.log",
+      "size": 247612
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\LAPTOP-2VN3CTJM-20260211-0023.log",
+      "size": 294810
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\LAPTOP-2VN3CTJM-20260211-0423.log",
+      "size": 295352
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\LAPTOP-2VN3CTJM-20260211-1921.log",
+      "size": 297470
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\LAPTOP-2VN3CTJM-20260216-0333.log",
+      "size": 248338
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\LAPTOP-2VN3CTJM-20260725-2354.log",
+      "size": 319506
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\LAPTOP-2VN3CTJM-20261223-1828.log",
+      "size": 356400
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\LAPTOP-2VN3CTJM-20261223-1829.log",
+      "size": 118698
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\LAPTOP-2VN3CTJM-20261224-1203.log",
+      "size": 85992
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\LAPTOP-2VN3CTJM-20261224-1205.log",
+      "size": 85986
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\LAPTOP-2VN3CTJM-20261224-1604.log",
+      "size": 85980
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\LAPTOP-2VN3CTJM-20261224-2009.log",
+      "size": 84942
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\LAPTOP-2VN3CTJM-20261225-1043.log",
+      "size": 85934
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\LAPTOP-2VN3CTJM-20261225-1058.log",
+      "size": 85004
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\LAPTOP-2VN3CTJM-20261225-1211.log",
+      "size": 97436
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\LAPTOP-2VN3CTJM-20261225-1529.log",
+      "size": 85982
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-10040.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-10096.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-11032.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-11040.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-11088.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-11284.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-1136.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-11564.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-11704.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-1208.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-12140.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-12676.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-12688.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-12760.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-12880.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-12972.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-13788.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-13948.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-14172.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-14224.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-14436.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-14568.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-14736.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-14920.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-15024.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-15468.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-15492.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-16708.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-16824.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-1684.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-16900.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-17484.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-17492.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-17624.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-17632.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-17692.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-17864.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-17928.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-18064.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-18160.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-18400.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-18592.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-18632.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-18752.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-18768.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-18892.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-1900.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-19204.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-19304.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-19356.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-19444.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-19764.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-20096.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-20188.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-20536.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-21092.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-21204.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-2128.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-21760.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-21776.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-21924.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-22624.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-23100.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-23192.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-23420.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-23424.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-23724.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-23760.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-24096.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-24288.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-25256.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-25584.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-25656.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-25784.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-25816.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-26556.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-2660.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-26632.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-26748.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-27260.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-27284.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-27560.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-28264.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-28400.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-28412.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-28612.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-28624.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-28628.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-28908.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-28952.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-29284.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-29812.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-3084.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-31416.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-31484.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-31524.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-31968.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-32504.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-33612.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-34084.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-34932.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-4056.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-4108.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-4736.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-484.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-4956.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-5068.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-520.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-5228.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-5292.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-5532.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-6532.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-6692.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-6972.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-7844.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-8200.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-8232.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-8720.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-9024.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-904.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-9436.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-9660.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\mat-debug-9848.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\msedge_installer.log",
+      "size": 1994
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\native_push_sensors",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\ollama_temp_icon_0674500e82a6b1460e1dfbc39baf5f54",
+      "size": 118876
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\ollama_temp_icon_a31919c34aab32214e9350fa576d084f",
+      "size": 118170
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Python 3.10.2 (64-bit)_20261224115457.log",
+      "size": 59908
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Python 3.10.2 (64-bit)_20261224115457_000_path_JustForMe.log",
+      "size": 82986
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Python 3.10.2 (64-bit)_20261224115457_001_pip_JustForMe.log",
+      "size": 107716
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Python 3.10.2 (64-bit)_20261224115457_002_tcltk_JustForMe.log",
+      "size": 2456166
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Python 3.10.2 (64-bit)_20261224115457_003_tools_JustForMe.log",
+      "size": 244572
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Python 3.10.2 (64-bit)_20261224115457_004_doc_JustForMe.log",
+      "size": 89738
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Python 3.10.2 (64-bit)_20261224115457_005_test_JustForMe.log",
+      "size": 2128002
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Python 3.10.2 (64-bit)_20261224115457_006_lib_JustForMe.log",
+      "size": 1579420
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Python 3.10.2 (64-bit)_20261224115457_007_exe_JustForMe.log",
+      "size": 107148
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Python 3.10.2 (64-bit)_20261224115457_008_dev_JustForMe.log",
+      "size": 336824
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Python 3.10.2 (64-bit)_20261224115457_009_core_JustForMe.log",
+      "size": 80286
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Python 3.11.9 (64-bit)_20261224120121.log",
+      "size": 79488
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Python 3.11.9 (64-bit)_20261224120121_000_core_JustForMe.log",
+      "size": 90246
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Python 3.11.9 (64-bit)_20261224120121_001_exe_JustForMe.log",
+      "size": 120340
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Python 3.11.9 (64-bit)_20261224120121_002_dev_JustForMe.log",
+      "size": 478120
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Python 3.11.9 (64-bit)_20261224120121_003_lib_JustForMe.log",
+      "size": 1998176
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Python 3.11.9 (64-bit)_20261224120121_004_test_JustForMe.log",
+      "size": 3477268
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Python 3.11.9 (64-bit)_20261224120121_005_doc_JustForMe.log",
+      "size": 1301174
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Python 3.11.9 (64-bit)_20261224120121_006_tools_JustForMe.log",
+      "size": 294138
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Python 3.11.9 (64-bit)_20261224120121_007_tcltk_JustForMe.log",
+      "size": 3245594
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Python 3.11.9 (64-bit)_20261224120121_008_pip_JustForMe.log",
+      "size": 117606
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Python 3.11.9 (64-bit)_20261224120121_009_path_JustForMe.log",
+      "size": 90980
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python_first_run_20260103030939_19948.log",
+      "size": 22873
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python_uninstall_20261224115439_19572.log",
+      "size": 2844
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Setup Log 2026-01-13 #001.txt",
+      "size": 1411766
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Setup Log 2026-02-12 #001.txt",
+      "size": 286549
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Setup Log 2026-12-25 #001.txt",
+      "size": 1861045
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\StructuredQuery.log",
+      "size": 39902
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\tmp-u63.xpi",
+      "size": 3921580
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\TWAIN.LOG",
+      "size": 887
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Twain001.Mtx",
+      "size": 3
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Twunk001.MTX",
+      "size": 156
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Twunk002.MTX",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\umevents.tmp",
+      "size": 8192
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\upgrade_sensors",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\vscode-inno-updater-1798214774.log",
+      "size": 9720
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\vscode-inno-updater-1798214831.log",
+      "size": 3387
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\vscode-inno-updater-1798214973.log",
+      "size": 2141
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct108B.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct14CE.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct152A.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct15DE.tmp",
+      "size": 103170
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct1636.tmp",
+      "size": 899
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct1693.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct1B34.tmp",
+      "size": 103340
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct1B67.tmp",
+      "size": 99988328
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct1BDD.tmp",
+      "size": 103464
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct2292.tmp",
+      "size": 6141
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct234E.tmp",
+      "size": 106217
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct2868.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct2E2B.tmp",
+      "size": 103340
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct2F45.tmp",
+      "size": 103356
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct3121.tmp",
+      "size": 106217
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct345A.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct3552.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct36E8.tmp",
+      "size": 29612
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct3E8C.tmp",
+      "size": 103698
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct4391.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct4406.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct4415.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct4954.tmp",
+      "size": 33246
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct4A00.tmp",
+      "size": 106217
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct4A59.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct4CE4.tmp",
+      "size": 103356
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct4CE5.tmp",
+      "size": 103356
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct4EB6.tmp",
+      "size": 614
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct4F02.tmp",
+      "size": 106217
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct51D8.tmp",
+      "size": 899
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct5230.tmp",
+      "size": 150594960
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct5387.tmp",
+      "size": 103170
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct5503.tmp",
+      "size": 899
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct550D.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct604B.tmp",
+      "size": 5679885
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct6156.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct6659.tmp",
+      "size": 98866064
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct6CA3.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct6D3D.tmp",
+      "size": 103356
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct6E6F.tmp",
+      "size": 106217
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct6FD.tmp",
+      "size": 103464
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct71FE.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct72DB.tmp",
+      "size": 103170
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct72EB.tmp",
+      "size": 103170
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct74ED.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct774B.tmp",
+      "size": 1521
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct782D.tmp",
+      "size": 103367
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct784F.tmp",
+      "size": 33238
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct7850.tmp",
+      "size": 106217
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct7915.tmp",
+      "size": 6141
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct7916.tmp",
+      "size": 103356
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct7933.tmp",
+      "size": 103356
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct798D.tmp",
+      "size": 103356
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct8222.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct8233.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct83F5.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct86A5.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct8E3B.tmp",
+      "size": 103367
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct8E3C.tmp",
+      "size": 103367
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct901A.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct901B.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct908D.tmp",
+      "size": 106217
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct9260.tmp",
+      "size": 106217
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct95AF.tmp",
+      "size": 899
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct971C.tmp",
+      "size": 5882180
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wct9751.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctA1A0.tmp",
+      "size": 28382
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctA1A1.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctA248.tmp",
+      "size": 103464
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctA28.tmp",
+      "size": 103356
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctA339.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctA64.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctA643.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctA64A.tmp",
+      "size": 106217
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctA65.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctA6EF.tmp",
+      "size": 103171
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctA92.tmp",
+      "size": 103356
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctAD46.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctAF4F.tmp",
+      "size": 103367
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctB612.tmp",
+      "size": 103335
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctB613.tmp",
+      "size": 103335
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctB875.tmp",
+      "size": 899
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctBE91.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctBEAF.tmp",
+      "size": 899
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctBEC7.tmp",
+      "size": 106217
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctBFD9.tmp",
+      "size": 103340
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctC048.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctC1AB.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctC280.tmp",
+      "size": 103340
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctC40E.tmp",
+      "size": 33238
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctC5CB.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctC877.tmp",
+      "size": 106217
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctCE1D.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctCE95.tmp",
+      "size": 103464
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctD283.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctD5EE.tmp",
+      "size": 103171
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctD899.tmp",
+      "size": 103335
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctD926.tmp",
+      "size": 896
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctDD4F.tmp",
+      "size": 33246
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctDD9B.tmp",
+      "size": 100342632
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctE08F.tmp",
+      "size": 106217
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctE1A6.tmp",
+      "size": 103335
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctE2FA.tmp",
+      "size": 103356
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctE53C.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctEFF7.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctF29F.tmp",
+      "size": 103356
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctF2A0.tmp",
+      "size": 103356
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctF396.tmp",
+      "size": 899
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctF59B.tmp",
+      "size": 150591336
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\wctF7BC.tmp",
+      "size": 106217
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\WER.e3719dcb-bdc3-4310-a883-ce72feae7375.tmp.tdref",
+      "size": 619761
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\{12F1F214-D8B7-425A-A57D-7A4B69CB8509} - OProcSessId.dat",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\{6348122F-351E-4B74-A9D5-BCA455BCDF5F} - OProcSessId.dat",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\{AB271750-2D7E-47B5-9A32-66F1113A9405} - OProcSessId.dat",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\{B275D10C-799A-43A4-AEC6-BE67E38C8957} - OProcSessId.dat",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\{EC1160E1-63FF-415C-B8FB-20081FBDB08E} - OProcSessId.dat",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\.opera\\Opera Installer\\opera_installer_20260201055041446.log",
+      "size": 51104
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\.opera\\Opera Installer\\opera_installer_20260201055045150.log",
+      "size": 4071
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\.opera\\Opera Installer\\opera_installer_20260201055051039.log",
+      "size": 4587
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\.opera\\Opera Installer\\opera_installer_20260416162618490.log",
+      "size": 50382
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\.opera\\Opera Installer\\opera_installer_20260416162626007.log",
+      "size": 4728
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\.opera\\Opera Installer\\opera_installer_20260416162636868.log",
+      "size": 5841
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\.opera\\Opera Installer\\opera_installer_20261223180320953.log",
+      "size": 52292
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\.opera\\Opera Installer\\opera_installer_20261223180325042.log",
+      "size": 4766
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\.opera\\Opera Installer\\opera_installer_20261223180332240.log",
+      "size": 5733
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\7zO4BBB2389\\LISEZMOI.txt",
+      "size": 1107
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\7zO4BBD4F78\\empire_2025_autonome.py",
+      "size": 7247
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\7zO4BBD4F78\\empire_data\\empire_report.json",
+      "size": 1543
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\7zO4BBD4F78\\empire_data\\speech.wav",
+      "size": 32044
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\acrobat_sbx\\acroNGLLog.txt",
+      "size": 80890
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\acrobat_sbx\\NGL\\NGLClient_AcrobatReader125.1.20997.6 2026-01-13 20-42-20-442.log",
+      "size": 44866
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\acrobat_sbx\\NGL\\NGLClient_AcrobatReader125.1.20997.6 2026-01-13 20-44-38-130.log",
+      "size": 45225
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\acrobat_sbx\\NGL\\NGLClient_AcrobatReader125.1.20997.6 2026-01-13 20-44-52-199.log",
+      "size": 34602
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\acrobat_sbx\\NGL\\NGLClient_AcrobatReader125.1.20997.6 2026-01-13 20-47-29-166.log",
+      "size": 38893
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\acrobat_sbx\\NGL\\NGLClient_AcrobatReader125.1.20997.6 2026-01-13 20-48-30-511.log",
+      "size": 39478
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\acrobat_sbx\\NGL\\NGLClient_AcrobatReader125.1.20997.6 2026-01-14 18-07-04-402.log",
+      "size": 38988
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\acrobat_sbx\\NGL\\NGLClient_AcrobatReader125.1.20997.6 2026-01-15 17-30-57-483.log",
+      "size": 102116
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\acrobat_sbx\\NGL\\NGLClient_AcrobatReader125.1.20997.6 2026-01-16 19-37-44-920.log",
+      "size": 102120
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\acrobat_sbx\\NGL\\NGLClient_AcrobatReader125.1.20997.6 2026-02-01 05-53-06-976.log",
+      "size": 32355
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\acrobat_sbx\\NGL\\NGLClient_AcrobatReader125.1.20997.6.log",
+      "size": 43661
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\acrobat_sbx\\NGL\\NGLClient_AcrobatReader125.1.21111.6 2026-02-11 01-28-44-961.log",
+      "size": 35374
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\acrobat_sbx\\NGL\\NGLClient_AcrobatReader125.1.21111.6 2026-02-11 01-31-21-426.log",
+      "size": 43717
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\acrobat_sbx\\NGL\\NGLClient_AcrobatReader125.1.21111.6 2026-02-11 17-38-26-100.log",
+      "size": 43749
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\acrobat_sbx\\NGL\\NGLClient_AcrobatReader125.1.21111.6 2026-02-16 03-48-38-547.log",
+      "size": 43848
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\acrobat_sbx\\NGL\\NGLClient_AcrobatReader125.1.21111.6.log",
+      "size": 64353
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\acrobat_sbx\\NGL\\NglFeatureConfig",
+      "size": 1760
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\acrobat_sbx\\NGL\\NglIEvtAppOPMPDStg_AcrobatReader1",
+      "size": 76
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\acrobat_sbx\\NGL\\NglIEvtOPMPDStg",
+      "size": 72
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\chrome_url_fetcher_20764_1519003264\\EGJIDJBPGLICHDCONDBCBDNBEEPPGDPH_2_80_0_0.crx",
+      "size": 1412554
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\edge_DO_18400_1947699999\\DO364F.tmp",
+      "size": 22403
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\LogMeInLogs\\G2MInst.log",
+      "size": 10719
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\LogMeInLogs\\G2MInstX.log",
+      "size": 5192
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Microsoft\\Teams\\meeting-addin\\meeting-addin-t21-msi.log",
+      "size": 1333
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\msedgeedge_BITS_24084_1018095320\\BIT6F57.tmp",
+      "size": 24441
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\MxMsiLogs\\SamProX6_Suite_20261224_115840.zip",
+      "size": 635375
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-7\\test_code_project_blocks_trave0\\safe-app\\project.json",
+      "size": 74
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-7\\test_code_project_lifecycle0\\snake-demo\\project.json",
+      "size": 76
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-7\\test_code_project_lifecycle0\\snake-demo\\src\\index.html",
+      "size": 14
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-7\\test_confirmation_n1_allowed_w0\\audit.jsonl",
+      "size": 144
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-7\\test_confirmation_n2_denied_wi0\\audit.jsonl",
+      "size": 180
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-7\\test_confirmation_n2_uses_call0\\audit.jsonl",
+      "size": 165
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-7\\test_record_and_read_entries0\\sanctuary_log.jsonl",
+      "size": 344
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-7\\test_save_and_list_asset0\\image\\hero-sprite.png",
+      "size": 4
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-7\\test_story_project_lifecycle0\\le-l-zard\\story.json",
+      "size": 75
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-7\\test_story_project_lifecycle0\\le-l-zard\\chapters\\chapitre-1.md",
+      "size": 10
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-7\\test_tools_code_write_denied_w0\\data\\audit.jsonl",
+      "size": 359
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-7\\test_tools_code_write_denied_w0\\projects\\demo\\project.json",
+      "size": 64
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-7\\test_tools_odds_and_story0\\audit.jsonl",
+      "size": 740
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-7\\test_tools_odds_and_story0\\stories\\test-story\\story.json",
+      "size": 76
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-7\\test_tools_odds_and_story0\\stories\\test-story\\chapters\\chapitre-1.md",
+      "size": 7
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-8\\test_code_project_blocks_trave0\\safe-app\\project.json",
+      "size": 74
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-8\\test_code_project_lifecycle0\\snake-demo\\project.json",
+      "size": 76
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-8\\test_code_project_lifecycle0\\snake-demo\\src\\index.html",
+      "size": 14
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-8\\test_confirmation_n1_allowed_w0\\audit.jsonl",
+      "size": 144
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-8\\test_confirmation_n2_denied_wi0\\audit.jsonl",
+      "size": 180
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-8\\test_confirmation_n2_uses_call0\\audit.jsonl",
+      "size": 165
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-8\\test_record_and_read_entries0\\sanctuary_log.jsonl",
+      "size": 344
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-8\\test_save_and_list_asset0\\image\\hero-sprite.png",
+      "size": 4
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-8\\test_story_project_lifecycle0\\le-l-zard\\story.json",
+      "size": 75
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-8\\test_story_project_lifecycle0\\le-l-zard\\chapters\\chapitre-1.md",
+      "size": 10
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-8\\test_tools_code_write_denied_w0\\data\\audit.jsonl",
+      "size": 359
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-8\\test_tools_code_write_denied_w0\\projects\\demo\\project.json",
+      "size": 64
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-8\\test_tools_odds_and_story0\\audit.jsonl",
+      "size": 740
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-8\\test_tools_odds_and_story0\\stories\\test-story\\story.json",
+      "size": 76
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-8\\test_tools_odds_and_story0\\stories\\test-story\\chapters\\chapitre-1.md",
+      "size": 7
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-9\\test_code_project_blocks_trave0\\safe-app\\project.json",
+      "size": 74
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-9\\test_code_project_lifecycle0\\snake-demo\\project.json",
+      "size": 76
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-9\\test_code_project_lifecycle0\\snake-demo\\src\\index.html",
+      "size": 14
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-9\\test_confirmation_n1_allowed_w0\\audit.jsonl",
+      "size": 144
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-9\\test_confirmation_n2_denied_wi0\\audit.jsonl",
+      "size": 180
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-9\\test_confirmation_n2_uses_call0\\audit.jsonl",
+      "size": 165
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-9\\test_record_and_read_entries0\\sanctuary_log.jsonl",
+      "size": 344
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-9\\test_save_and_list_asset0\\image\\hero-sprite.png",
+      "size": 4
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-9\\test_story_project_lifecycle0\\le-l-zard\\story.json",
+      "size": 75
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-9\\test_story_project_lifecycle0\\le-l-zard\\chapters\\chapitre-1.md",
+      "size": 10
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-9\\test_tools_code_write_denied_w0\\data\\audit.jsonl",
+      "size": 359
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-9\\test_tools_code_write_denied_w0\\projects\\demo\\project.json",
+      "size": 64
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-9\\test_tools_odds_and_story0\\audit.jsonl",
+      "size": 740
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-9\\test_tools_odds_and_story0\\stories\\test-story\\story.json",
+      "size": 76
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\pytest-of-wilst\\pytest-9\\test_tools_odds_and_story0\\stories\\test-story\\chapters\\chapitre-1.md",
+      "size": 7
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\04c3f7fe3b776c2fbc6c4c48c842d0a1d791340425\\cancellation-bg-0.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\04c3f7fe3b776c2fbc6c4c48c842d0a1d791340425\\cancellation-bg-11.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\04c3f7fe3b776c2fbc6c4c48c842d0a1d791340425\\cancellation-bg-13.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\04c3f7fe3b776c2fbc6c4c48c842d0a1d791340425\\cancellation-bg-15.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\04c3f7fe3b776c2fbc6c4c48c842d0a1d791340425\\cancellation-bg-17.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\04c3f7fe3b776c2fbc6c4c48c842d0a1d791340425\\cancellation-bg-19.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\04c3f7fe3b776c2fbc6c4c48c842d0a1d791340425\\cancellation-bg-2.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\04c3f7fe3b776c2fbc6c4c48c842d0a1d791340425\\cancellation-bg-21.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\04c3f7fe3b776c2fbc6c4c48c842d0a1d791340425\\cancellation-bg-23.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\04c3f7fe3b776c2fbc6c4c48c842d0a1d791340425\\cancellation-bg-5.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\04c3f7fe3b776c2fbc6c4c48c842d0a1d791340425\\cancellation-bg-7.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\04c3f7fe3b776c2fbc6c4c48c842d0a1d791340425\\cancellation-bg-9.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-0.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-10.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-100.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-102.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-104.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-106.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-108.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-110.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-112.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-114.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-116.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-118.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-12.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-120.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-122.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-124.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-126.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-128.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-130.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-132.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-134.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-136.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-138.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-14.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-140.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-142.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-144.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-146.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-148.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-150.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-152.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-154.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-156.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-158.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-16.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-160.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-162.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-164.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-166.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-168.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-170.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-172.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-174.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-176.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-178.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-18.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-180.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-182.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-184.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-186.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-188.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-191.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-194.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-196.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-198.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-2.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-20.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-200.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-202.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-204.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-206.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-208.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-210.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-212.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-214.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-216.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-218.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-22.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-220.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-222.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-224.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-226.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-229.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-231.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-233.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-235.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-238.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-24.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-241.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-244.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-246.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-248.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-250.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-252.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-254.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-256.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-258.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-26.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-261.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-263.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-266.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-268.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-271.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-273.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-275.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-277.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-279.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-28.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-281.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-283.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-285.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-288.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-290.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-292.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-294.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-296.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-298.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-30.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-300.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-302.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-304.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-306.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-309.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-312.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-315.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-317.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-319.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-32.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-321.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-323.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-326.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-328.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-34.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-36.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-38.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-40.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-42.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-44.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-46.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-48.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-50.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-52.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-54.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-56.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-58.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-6.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-60.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-62.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-64.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-66.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-68.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-70.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-72.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-74.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-76.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-78.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-8.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-81.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-84.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-86.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-88.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-90.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-92.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-94.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-96.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\python-languageserver-cancellation\\6bbaec582fcfc1e4ccd05cca81424ee707e47fc528\\cancellation-bg-98.tmp",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\scoped_dir20180_123934398\\Claude Setup.exe",
+      "size": 8228000
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\scoped_dir20180_1311203024\\GoogleDriveSetup.exe",
+      "size": 275387544
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\vscode-stable-user-x64\\CodeSetup-stable-5333c1dd678257d8b3d71cbd683e0923ad2d3d0d.exe",
+      "size": 261851472
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\vscode-stable-user-x64\\CodeSetup-stable-5333c1dd678257d8b3d71cbd683e0923ad2d3d0d.flag",
+      "size": 4
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Wondershare\\NativePush\\nativepush.log",
+      "size": 701646
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Wondershare\\NativePush\\nativepush.log.2026-01-17",
+      "size": 127894
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Wondershare\\NativePush\\nativepush.log.2026-02-10",
+      "size": 210008
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Wondershare\\NativePush\\nativepush.log.2026-02-11",
+      "size": 10342
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Wondershare\\NativePush\\nativepush.log.2026-02-16",
+      "size": 48144
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Wondershare\\NativePush\\nativepush.log.2026-07-25",
+      "size": 394285
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Wondershare\\NativePush\\wsCdnDown.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Wondershare\\NativePush\\wsCdnDown.log.2026-01-17",
+      "size": 116
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Wondershare\\NativePush\\wsCdnDown.log.2026-02-10",
+      "size": 115
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Wondershare\\NativePush\\wsCdnDown.log.2026-02-11",
+      "size": 115
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Wondershare\\NativePush\\wsCdnDown.log.2026-02-16",
+      "size": 115
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Wondershare\\NativePush\\wsCdnDown.log.2026-07-25",
+      "size": 115
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Wondershare\\NativePush\\wsUpgrade.log",
+      "size": 0
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Wondershare\\NativePush\\wsUpgrade.log.2026-01-17",
+      "size": 2021
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Wondershare\\NativePush\\wsUpgrade.log.2026-02-10",
+      "size": 951
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Wondershare\\NativePush\\wsUpgrade.log.2026-02-11",
+      "size": 3043
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Wondershare\\NativePush\\wsUpgrade.log.2026-02-16",
+      "size": 1997
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Wondershare\\NativePush\\wsUpgrade.log.2026-07-25",
+      "size": 951
+    },
+    {
+      "path": "C:\\Users\\wilst\\AppData\\Local\\Temp\\Wondershare\\NativePush\\wsUpgrade.log.2026-12-23",
+      "size": 1046
+    }
+  ]
+}
