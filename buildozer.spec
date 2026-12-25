@@ -1,4 +1,4 @@
-﻿[app]
+[app]
 title = Jarvis Guard
 package.name = jarvisguard
 package.domain = org.jarvis
